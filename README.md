@@ -51,6 +51,24 @@ suite.
 python run.py
 ```
 
+### Windows 10 setup
+
+1. **Python**: the python.org Windows installer bundles Tkinter by
+   default, so nothing extra to install there.
+2. **adb**: download "SDK Platform-Tools for Windows" from Google,
+   extract it somewhere permanent (e.g. `C:\platform-tools`), and add
+   that folder to your user `PATH` environment variable. If
+   `adb devices` already works in a terminal, you're set.
+3. **Getting this repo**: either `git clone
+   https://github.com/J-to-H/android-mdm-provisioner` (Git for Windows),
+   or click "Code → Download ZIP" on the GitHub page and extract it.
+4. **Run it**: open a terminal in the extracted folder and run
+   `python run.py` (or `py run.py`, depending on how your install
+   registered itself).
+5. USB drivers for the head unit and the on-device "Allow USB
+   debugging?" authorization prompt work exactly like your normal `adb`
+   workflow — nothing about this tool changes that.
+
 ## Using it
 
 1. **Device** — pick your head unit/phone from the dropdown (USB debugging
