@@ -1,0 +1,16 @@
+[
+  {
+    "name": "ManageEngine MDM",
+    "package": "com.manageengine.mdm.android",
+    "admin_receiver": "com.manageengine.mdm.framework.deviceadmin.DeviceAdminMonitor",
+    "apk_path": "",
+    "notes": "Known-good package/receiver pair confirmed on ManageEngine's own community forum. Install the matching MDMAndroidAgent.apk from your MDM console (ADB enrollment download link) before running this profile."
+  },
+  {
+    "name": "Custom / one-off",
+    "package": "",
+    "admin_receiver": "",
+    "apk_path": "",
+    "notes": "Fill in package + admin receiver manually, or use 'Detect receiver from APK'."
+  }
+]
