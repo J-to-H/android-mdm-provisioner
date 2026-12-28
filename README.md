@@ -55,13 +55,16 @@ python run.py
 
 1. **Python**: the python.org Windows installer bundles Tkinter by
    default, so nothing extra to install there.
-2. **adb**: download "SDK Platform-Tools for Windows" from Google,
-   extract it somewhere permanent (e.g. `C:\platform-tools`), and add
-   that folder to your user `PATH` environment variable. If
-   `adb devices` already works in a terminal, you're set.
+2. **adb**: download [SDK Platform-Tools for Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
+   (or get it from the [official platform-tools page](https://developer.android.com/tools/releases/platform-tools)
+   if that direct link ever moves), extract it somewhere permanent (e.g.
+   `C:\platform-tools`), and add that folder to your user `PATH`
+   environment variable. If `adb devices` already works in a terminal,
+   you're set.
 3. **Getting this repo**: either `git clone
    https://github.com/J-to-H/android-mdm-provisioner` (Git for Windows),
-   or click "Code → Download ZIP" on the GitHub page and extract it.
+   or download the [repo as a ZIP](https://github.com/J-to-H/android-mdm-provisioner/archive/refs/heads/main.zip)
+   directly and extract it.
 4. **Run it**: open a terminal in the extracted folder and run
    `python run.py` (or `py run.py`, depending on how your install
    registered itself).
